@@ -1,0 +1,18 @@
+.overviewCard{
+    padding: 10px;
+    border: 2px solid #f5f5f5;
+    border-radius: 5px;
+    width: 33%;
+}
+
+.overviewCard p{
+    color: #4b4b4bff;
+}
+
+.overviewCard.income h5{
+    color: green;
+}
+
+.overviewCard.expenses h5{
+    color: red;
+}
